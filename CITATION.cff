@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Drogi Życia w Polsce 1950–2024 (Life Path numbers in Poland)"
+type: dataset
+authors:
+  - name: "Drogowskaz Duszy"
+    website: "https://drogowskazduszy.pl"
+doi: "10.5281/zenodo.24553228"
+url: "https://drogowskazduszy.pl/dane/drogi-zycia-w-polsce"
+license: CC-BY-4.0
+date-released: "2026-11-26"
+keywords:
+  - numerology
+  - life path number
+  - Poland
+  - births
+  - open data
