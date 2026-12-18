@@ -6,7 +6,7 @@ Open dataset: numerology Life Path numbers for every calendar date from 1 Januar
 
 - Dataset page and method (PL): https://drogowskazduszy.pl/dane/drogi-zycia-w-polsce
 - DOI (Zenodo): https://doi.org/10.5281/zenodo.24553228
-- Also on Kaggle and Hugging Face (identical files).
+- The 1950–2024 file is also on Kaggle and Hugging Face (identical copies).
 
 ## Columns / Kolumny
 
@@ -19,6 +19,12 @@ Open dataset: numerology Life Path numbers for every calendar date from 1 Januar
 | `liczba_dat` | number of calendar dates that year with this value |
 | `odsetek_dat_proc` | share of dates, % (unweighted) |
 | `szacowana_liczba_urodzen` | estimated births with this value (each date of a year has equal weight) |
+
+## 2027 day by day / Rok 2027 dzień po dniu
+
+`rok-2027-dzien-po-dniu.csv`: Life Path and karmic debt for each of the 365 dates of 2027 (365 rows; columns `data`, `suma_cyfr`, `droga_zycia`, `dlug_karmiczny`). These are shares of dates, not births. Life Path 4 occurs on only 5 dates (1 Jan, 10 Jan, 29 Sep, 1 Oct, 10 Oct); 5 and 7 are the most frequent (42 dates each). Karmic debt: 67 dates (13, 14, 16, 19), 82 with 26. Page with calendar (PL): https://drogowskazduszy.pl/dane/rok-2027
+
+**Plik 2027:** Droga Życia i dług karmiczny każdej z 365 dat 2027 roku. To udziały dni, nie urodzeń. Czwórka wypada tylko 5 razy, 5 i 7 po 42 razy; dług karmiczny 67 dni (z sumą 26: 82).
 
 ## Method / Metoda
 
